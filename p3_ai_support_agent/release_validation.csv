@@ -1,0 +1,6 @@
+check,expected,actual,status
+Delivery rows match source,96470,96470,PASS
+Late-order total matches source,6534,6534,PASS
+Log rows match source,8000,8000,PASS
+Log lines with known sensitive patterns,0,0,PASS
+UAT regression (exit code),0,0,PASS

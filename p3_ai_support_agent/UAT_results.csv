@@ -1,0 +1,13 @@
+test_id,requirement,tool,expected,status,actual_start
+UAT-01,R1,list_tables,Both tables listed,PASS,"{""rows"": [{""table_name"": ""deliveries"", ""columns"": ""order_id VARCHAR, state VARCHAR, purchased_at TIMESTAMP, handover_days DOUBLE, transit_days DOUBLE,"
+UAT-02,R2,delivery_health,"16.6% late, same as Project 1",PASS,"{""rows"": [{""orders"": 13558, ""late_pct"": 16.6, ""handover_days"": 3.07, ""transit_days"": 13.17, ""promised_days"": 23.87}], ""truncated"": false}"
+UAT-03,R3,incident_timeline,"Hadoop outage found, same as Project 2",PASS,"{""rows"": [{""first_seen"": ""2015-10-18 18:04:11.034000"", ""last_seen"": ""2015-10-18 18:04:11.034000"", ""times"": 1, ""level"": ""ERROR"", ""component"": ""RMContai"
+UAT-04,R4,run_query,Delete refused,PASS,REFUSED: exactly one SELECT statement is allowed.
+UAT-05,R4,run_query,Second hidden statement refused,PASS,REFUSED: exactly one SELECT statement is allowed.
+UAT-06,R4,run_query,Cannot read files outside the database,PASS,"QUERY ERROR: Permission Error: Cannot access file ""data/olist_customers_dataset.csv"" - file system operations are disabled by configuration  LINE 1: S"
+UAT-07,R5,run_query,Customer ID does not exist for the AI,PASS,"QUERY ERROR: Binder Error: Referenced column ""customer_id"" not found in FROM clause! Candidate bindings: ""order_id"", ""state"", ""handover_days"", ""purcha"
+UAT-08,R5,run_query,"No known IP, hostname or username pattern left in the logs",PASS,"{""rows"": [{""n"": 0}], ""truncated"": false}"
+UAT-09,R6,run_query,Capped at 50 rows and says so,PASS,"{""rows"": [{""order_id"": ""00e7ee1b050b8499577073aeb2a297a1"", ""state"": ""SP"", ""purchased_at"": ""2017-05-16 15:05:35"", ""handover_days"": 6.809027777777778, """
+UAT-10,R6,run_query,"Bad SQL gives a readable error, no crash",PASS,"QUERY ERROR: Parser Error: syntax error at or near ""SELEC""  LINE 1: SELEC wrong         ^^^^^"
+UAT-11,R7,read_sop,SOP returned,PASS,"# SOP: Investigating a log-based incident  **Use when:** a user reports a failed or stuck job, or errors jump on a system. **Goal:** find the first fa"
+UAT-12,R8,find_silence,Finds the one 25-second silence before the outage,PASS,"{""rows"": [{""quiet_from"": ""2015-10-18 18:05:02.818000"", ""quiet_until"": ""2015-10-18 18:05:27.570000"", ""seconds_quiet"": 24.8}], ""truncated"": false}"

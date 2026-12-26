@@ -1,0 +1,13 @@
+system,level,pattern,times,cumulative_pct
+Hadoop,WARN,Address change detected. Old: <*>/<*>:<*> New: <*>:<*>,476,19.8
+Hadoop,WARN,Failed to renew lease for [DFSClient_NONMAPREDUCE_<*>_<*>] for <*> seconds.  Will retry shortly ...,326,33.4
+Zookeeper,WARN,Interrupted while waiting for message on queue,314,46.5
+Zookeeper,WARN,"Connection broken for id <*>, my id = <*>, error =",291,58.6
+Zookeeper,WARN,Interrupting SendWorker,266,69.7
+Zookeeper,WARN,Send worker leaving thread,262,80.6
+Hadoop,ERROR,ERROR IN CONTACTING RM.,147,86.7
+Zookeeper,WARN,Cannot open channel to <*> at election address /<*>:<*>,86,90.3
+HDFS,WARN,<*>:<*>:Got exception while serving blk_<*> to /<*>:,80,93.6
+Zookeeper,WARN,Connection request from old client /<*>:<*>; will be dropped if server is in r-o mode,39,95.2
+Zookeeper,WARN,caught end of stream exception,37,96.8
+OpenStack,WARN,Unknown base file: <*>,30,98.0

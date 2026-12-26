@@ -1,0 +1,6 @@
+quiet_from,quiet_until,seconds_quiet,next_level,next_message
+2015-10-18 18:05:02.818,2015-10-18 18:05:27.570,24.8,WARN,Address change detected. Old: msra-sa-41/10.190.173.170:9000 New: msra-sa-41:9000
+2015-10-18 18:04:59.787,2015-10-18 18:05:02.802,3.0,INFO,Progress of TaskAttempt attempt_1445144423722_0020_m_000001_0 is : 0.37551183
+2015-10-18 18:04:57.443,2015-10-18 18:04:59.771,2.3,INFO,Progress of TaskAttempt attempt_1445144423722_0020_m_000001_0 is : 0.37551183
+2015-10-18 18:04:15.049,2015-10-18 18:04:16.440,1.4,INFO,Progress of TaskAttempt attempt_1445144423722_0020_m_000001_0 is : 0.31981927
+2015-10-18 18:04:12.143,2015-10-18 18:04:13.346,1.2,INFO,Progress of TaskAttempt attempt_1445144423722_0020_m_000001_0 is : 0.29115766

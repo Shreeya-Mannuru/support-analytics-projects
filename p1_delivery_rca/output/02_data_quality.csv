@@ -1,0 +1,9 @@
+check_name,bad_rows
+Handed to carrier before approval,1359
+Order with no items,775
+Order with more than one review,547
+Delivered before carrier received it,23
+Delivered status but no approval date,14
+Delivered status but no delivery date,8
+Cancelled but has a delivery date,6
+Duplicate order_id,0
